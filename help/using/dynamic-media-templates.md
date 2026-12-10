@@ -13,10 +13,10 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b4d4525733ecb7beeec9babd93b479a89760e820
+source-git-commit: b5ebc3c612508f55870311158a03048fb7390404
 workflow-type: tm+mt
-source-wordcount: '3017'
-ht-degree: 99%
+source-wordcount: '3023'
+ht-degree: 98%
 ---
 # Dynamic Media-Vorlagen{#dynamic-media-templates}
 
@@ -26,8 +26,8 @@ ht-degree: 99%
 >[!CONTEXTUALHELP]
 >id="assets_dm_templates"
 >title="Verwalten von Dynamic Media-Vorlagen"
->abstract="Erstellen und personalisieren Sie Bild- und Textbanner im Handumdrehen über eine benutzerfreundliche WYSIWYG-Oberfläche und betten Sie die Dynamic Media-URL in Erstanbieter- oder Drittanbieterprogramme ein, um besonders ansprechende Erlebnisse zu schaffen. Probieren Sie es aus!"
->additional-url="https://images-tv.adobe.com/mpcv3/4477/b74738ca-888c-4a37-9a9e-14fabd68ee45_1738206841.854x480at800_h264.mp4" text="Video ansehen"
+>abstract="Erstellen und personalisieren Sie Bild- und Textbanner im Handumdrehen über eine benutzerfreundliche WYSIWYG-Oberfläche und betten Sie die Dynamic Media-URL in eigene Anwendungen oder Anwendungen von Drittanbietern ein, um besonders ansprechende Erlebnisse zu schaffen. Probieren Sie es aus!"
+>additional-url="https://images-tv.adobe.com/mpcv3/4477/3510395/83ae6547-4e15-42b2-8ded-5e85c06d399f/f729d5d8-8155-4beb-9355-1dba9ebb20b2_1796893371.854x480at800_h264.mp4" text="Video ansehen"
 
 Erstellen Sie Dynamic Media-Vorlagen mit einem WYSIWYG-Vorlageneditor und schließen Sie mehrere Bilder und Textebenen ein, um Banner und Flyer schnell zu erstellen und in nachgelagerten Anwendungen zu verwenden. Sie können auch Parameter zu den Bildern und Textebenen in der Vorlage hinzufügen und [Dynamic Media-URLs](https://experienceleague.adobe.com/de/docs/commerce-admin/content-design/wysiwyg/storage/catalog-urls-dynamic-media) verwenden, um die Werte für diese Ebenen in Echtzeit zu aktualisieren.
 
@@ -41,7 +41,7 @@ Zu den Hauptfunktionen gehören:
 
 Zu den wichtigsten Vorteilen von Dynamic Media-Vorlagen gehören:
 
-* **1:1-Optimierung von Personalization:** Passen Sie Inhalte an Echtzeit-Kundensignale an.
+* **1:1-Personalization optimieren:** Passen Sie Inhalte an Echtzeit-Kundensignale an.
 * **Weniger manueller Aufwand:** Automatisieren und beschleunigen Sie die Inhaltserstellung und -verwaltung.
 * **Sicherstellung konsistenter Omni-Channel-Erlebnisse:** Gewährleisten Sie die Markenkonsistenz kanalübergreifend.
 * **Effektive Wiederverwendung von Inhalten:** Vermeiden Sie Inhalte für die einmalige Verwendung und skalieren Sie mit dynamischen, parametrisierten Vorlagen.
@@ -184,7 +184,7 @@ So parametrisieren Sie eine Ebene:
 
 1. Klicken Sie auf ![Sofortige Inhaltserstellung](/help/using/assets/show-layers-list.svg), wählen Sie eine Ebene aus und klicken Sie auf **[!UICONTROL Parameter]**. Das Bedienfeld **[!UICONTROL Parameter]** wird angezeigt.
 1. Schalten Sie **[!UICONTROL Parameter einschließen]** um, um eine Eigenschaft zu parametrisieren. Informationen zum Verhalten der Eigenschaft nach der Parametrisierung finden Sie [hier](#parameterisation-options-or-allowed-parameters).
-1. **Optional:** Benennen Sie den Parameter um. Ein Parametername hat einen Ebenennamen, gefolgt von einem Suffix. Für eine ausgewählte Ebene verwenden alle parametrisierten Eigenschaften denselben Ebenennamen, gefolgt von einem variierenden Suffix. Benennen Sie den Ebenennamen um, indem Sie der semantischen Namenskonvention folgen, sodass bei Aufnahme des Parameters in die URL der Parametername selbst den Inhalt oder den Zweck der Ebene erklärt.
+1. **Optional:** Benennen Sie den Parameter um. Ein Parametername besteht aus einem Ebenennamen und einem nachfolgenden Suffix. Für eine ausgewählte Ebene verwenden alle parametrisierten Eigenschaften denselben Ebenennamen, gefolgt von einem variierenden Suffix. Benennen Sie den Ebenennamen um, indem Sie der semantischen Namenskonvention folgen, sodass bei Aufnahme des Parameters in die URL der Parametername selbst den Inhalt oder den Zweck der Ebene erklärt.
 1. Klicken Sie auf **[!UICONTROL Speichern]**.
    ![Sofortige Inhaltserstellung](/help/using/assets/parameterise-a-layer.png)
    Um zwischen dem Bedienfeld „Parameter“ eines Bildes und der Textebene zu wechseln, wählen Sie die Ebene auf der Arbeitsfläche aus und klicken Sie auf **[!UICONTROL Parameter]**.
@@ -204,7 +204,7 @@ Die parametrisierten Eigenschaften können als URL-Parameter in die Vorlagen-URL
 
 **Textformatierungsparameter:**
 
-Schließen Sie die folgenden Parameter ein, um den Text, seine Schriftart, Farbe und Größe aus der URL zu bearbeiten, indem Sie die Werte des Parameters in der URL aktualisieren.
+Fügen Sie die folgenden Parameter hinzu, um den Text sowie dessen Schriftart, Farbe und Größe durch Aktualisieren der Parameterwerte in der URL zu bearbeiten.
 
 **Text:** Fügen Sie dies ein, um Text in der URL zu aktualisieren.
 **Schriftfamilie:** Fügen Sie dies ein, um die Schriftart des Textes in der URL zu aktualisieren.
@@ -237,7 +237,7 @@ Führen Sie die folgenden Schritte aus, um die Vorlage in der Vorschau anzuzeige
 
    Die Vorlage wird sofort aktualisiert, wobei der bearbeitete Text angezeigt und das vorherige Bild durch das neue Bild ersetzt wird. Darüber hinaus spiegelt der Bildparameterwert den neuen Bildpfad wider. Auf ähnliche Weise können Sie die Größe einer Ebene ändern, indem Sie ihre Werte anpassen. Die Änderungen werden dann in Echtzeit auf die Vorlage angewendet.
 1. Wählen Sie den Parameter „Ausblenden“ für [gruppierte Ebenen](#group-layers) aus der Liste aus, um sie zusammen in der Vorlage ein- oder auszublenden.
-1. **Optional:** Ändern Sie den Wert des Parameters **[!UICONTROL Ausblenden]** von 0 auf 1 oder umgekehrt und klicken Sie auf **[!UICONTROL Aktualisieren]**, um die Änderungen anzuzeigen. Ebenen mit demselben Parameter „Ausblenden“ werden zusammen ausgeblendet oder angezeigt. Auf ähnliche Weise können Sie die Sichtbarkeit der Ebenen über die URL steuern.
+1. **Optional:** Ändern Sie den Wert des Parameters **[!UICONTROL Ausblenden]** von 0 auf 1 oder umgekehrt und klicken Sie auf **[!UICONTROL Aktualisieren]**, um die Änderungen anzuzeigen. Ebenen mit demselben Ausblendparameter werden gemeinsam ein- oder ausgeblendet. Auf ähnliche Weise können Sie die Sichtbarkeit der Ebenen über die URL steuern.
 
    ![Spontanes Erstellen von Inhalten](/help/using/assets/dm-templates-publish-status.png)
 Sie können auch **[!UICONTROL Alle Parameter einbeziehen]** umschalten, um alle angezeigten Parameterwerte zu bearbeiten und die Aktualisierungen in der Vorlagenvorschau anzuzeigen.
@@ -281,11 +281,11 @@ Gehen Sie wie folgt vor, um die Vorlage zu bearbeiten:
 1. Klicken Sie in Assets Essentials auf **[!UICONTROL Dynamic Media-Assets]**.
 2. Navigieren Sie zum Speicherort der Vorlage.
 3. Wählen Sie die Vorlage aus.
-4. Klicken Sie auf **[!UICONTROL Vorlage bearbeiten]**. Auf der Vorlagenarbeitsfläche werden die Vorlage und die Liste aller zugehörigen Ebenen im Bedienfeld „Ebenen“ angezeigt. Bearbeiten Sie Ihre Vorlage gemäß Ihren Anforderungen.
+4. Klicken Sie auf **[!UICONTROL Vorlage bearbeiten]**. Auf der Vorlagenarbeitsfläche werden die Vorlage und die Liste aller zugehörigen Ebenen im Panel „Ebenen“ angezeigt. Bearbeiten Sie Ihre Vorlage gemäß Ihren Anforderungen.
 
 ## Wichtige Hinweise {#important-points-to-note}
 
-* Nachdem Sie eine Vorlage mit parametrisierten Bildebenen für dynamische Aktualisierungen erstellt haben, stellen Sie sicher, dass die für zukünftige Aktualisierungen vorgesehenen Bilder dieselben Abmessungen wie die parametrisierten Bilder aufweisen. Dadurch passen die Bilder perfekt in die Ebenen, ohne Überlauf oder leere Räume. Derzeit unterstützt die Vorlage keine automatischen Anpassungen der Abmessungen, um Bilder in die Ebenen einzupassen.
+* Nachdem Sie eine Vorlage mit parametrisierten Bildebenen für dynamische Aktualisierungen erstellt haben, stellen Sie sicher, dass die für zukünftige Aktualisierungen vorgesehenen Bilder dieselben Abmessungen wie die parametrisierten Bilder aufweisen. Dadurch passen die Bilder genau in die Ebenen, ohne über deren Grenzen hinauszuragen oder leere Bereiche zu hinterlassen. Derzeit unterstützt die Vorlage keine automatischen Anpassungen der Abmessungen, um Bilder in die Ebenen einzupassen.
 * In einer Textebene werden keine Unterzeichenfolgen unterstützt. Benutzende können auf die Unterzeichenfolge einer Textebene keine anderen Schrifteigenschaften anwenden.
 * Die Unterstützung mehrerer Dynamic Media-Unternehmen ist bei Dynamic Media-Vorlagen derzeit nicht verfügbar.
 * Beim Kopieren oder Verschieben zeigt die Zielauswahl alle Ordner an (einschließlich nicht mit Dynamic Media synchronisierter Ordner). Außerdem werden derzeit nicht die Dynamic Media-Vorlagen-Assets angezeigt (beides sind Einschränkungen der Zielauswahl).
