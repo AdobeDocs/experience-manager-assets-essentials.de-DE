@@ -1,28 +1,27 @@
 ---
 source-git-commit: 40f8747c8a6f93717120f44a3829166422f3442f
 workflow-type: tm+mt
-source-wordcount: '172'
-ht-degree: 100%
-
+source-wordcount: '171'
+ht-degree: 0%
 ---
 # MIT-Lizenz
 
-© Copyright 2021 Adobe. All rights reserved.
+© Copyright 2021 Adobe. Alle Rechte vorbehalten.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the &quot;Software&quot;), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Jede Person, die eine Kopie erhält, wird hiermit unentgeltlich ermächtigt
+von dieser Software und den dazugehörigen Dokumentationsdateien („Software„) zu verarbeiten
+in der Software ohne Einschränkung, einschließlich und ohne Einschränkung der Rechte
+Verwenden, Kopieren, Ändern, Zusammenführen, Veröffentlichen, Verteilen, Unterlizenzierung und/oder Verkaufen
+Kopien der Software, und um Personen, denen die Software zur Verfügung steht,
+zu diesem Zweck unter folgenden Bedingungen bereitgestellt werden:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Der obige Urheberrechtshinweis und dieser Berechtigungshinweis sind in allen
+Kopien oder wesentliche Teile der Software.
 
-THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+DIE SOFTWARE WIRD IM VORLIEGENDEN ZUSTAND UND OHNE GEWÄHRLEISTUNG JEGLICHER ART, OHNE AUSDRÜCKLICHE ODER
+IMPLIZIERT, EINSCHLIESSLICH, ABER NICHT BESCHRÄNKT AUF DIE GEWÄHRLEISTUNG DER HANDELBARKEIT,
+EIGNUNG FÜR EINEN BESTIMMTEN ZWECK UND NICHTVERLETZUNG. AUF KEINEN FALL DARF DIE
+AUTOREN ODER URHEBERRECHTSINHABER HAFTEN FÜR JEGLICHE ANSPRÜCHE, SCHÄDEN ODER SONSTIGE
+HAFTUNG, UNABHÄNGIG DAVON, OB ES SICH UM EINE VERTRAGSGEMÄSSE, UNERLAUBTE ODER SONSTIGE HANDLUNG HANDELT,
+AUSSERHALB ODER IN VERBINDUNG MIT DER SOFTWARE ODER DER NUTZUNG ODER ANDEREN GESCHÄFTSBEZIEHUNGEN IN
 SOFTWARE.
